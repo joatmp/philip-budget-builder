@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PHILIP BUDGET BUILDER</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="window" role="application" aria-label="Philip Budget Builder">
+    <header class="titlebar">
+      <div class="titlebar-left">
+        <div class="window-icon" aria-hidden="true">💼</div>
+        <div class="title">PHILIP BUDGET BUILDER</div>
+      </div>
+      <div class="titlebar-right">
+        <button class="title-btn minimize" title="Minimize" aria-label="Minimize">—</button>
+        <button class="title-btn maximize" title="Maximize" aria-label="Maximize">▢</button>
+        <button class="title-btn close" title="Close" aria-label="Close">✕</button>
+      </div>
+    </header>
+
+    <main class="app">
+      <section class="income-panel">
+        <label for="income" class="label">Monthly Income (₱)</label>
+        <div class="income-row">
+          <input id="income" type="number" min="0" step="1" inputmode="numeric" />
+          <button id="suggest" class="btn primary">Suggest Allocation</button>
+        </div>
+        <p class="hint">Prefilled with ₱10,000. Adjust to match your real income.</p>
+      </section>
+
+      <section class="summary-panel">
+        <div class="totals">
+          <div class="total-item">
+            <div class="label">Total Allocated</div>
+            <div id="totalAllocated" class="value">₱0</div>
+          </div>
+          <div class="total-item">
+            <div class="label">Remaining</div>
+            <div id="remaining" class="value">₱0</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="addCategory" class="btn">+ Add Category</button>
+          <button id="reset" class="btn ghost">Reset to Defaults</button>
+        </div>
+      </section>
+
+      <section class="categories-panel" aria-live="polite">
+        <h2 class="section-title">Budget Categories</h2>
+        <div id="categoriesList" class="categories-list"></div>
+      </section>
+
+      <section class="actions-panel">
+        <button id="saveBtn" class="btn primary">Save</button>
+        <button id="exportCsv" class="btn">Export CSV</button>
+        <button id="copySummary" class="btn ghost">Copy Summary</button>
+      </section>
+
+      <footer class="footer">
+        <small>Made for quick monthly planning · Mobile-first · Windows-style UI</small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

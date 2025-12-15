@@ -1,0 +1,9 @@
+{
+  "name": "philip-budget-builder",
+  "version": "1.0.0",
+  "description": "Mobile-first Windows-style monthly budget web app",
+  "scripts": {
+    "zip": "bash ./create-zip.sh"
+  },
+  "license": "MIT"
+}
